@@ -77,7 +77,7 @@ function plugin_version_mycustomview()
       'version'        => PLUGIN_MYCUSTOMVIEW_VERSION,
       'author'         => 'REINERT Joris',
       'license'        => 'GPLv3+',
-      'homepage'       => 'https://github.com/LRYDark/mycustomview/releases',
+      'homepage'       => 'https://github.com/GLPI-JCD-Archives/mycustomview/releases',
       'requirements'   => [
          'glpi' => [
                'min' => PLUGIN_MYCUSTOMVIEW_MIN_GLPI,
