@@ -22,9 +22,9 @@ MyCustomView est un plugin pour GLPI qui personnalise la page d'accueil par grou
 
 | GLPI | Branche | Version du plugin | Téléchargement |
 |---|---|---|---|
-| 12.0.x | [`GLPI_12`](https://jcd-forgejo.francecentral.cloudapp.azure.com/GLPI_PLUGIN_ARCHIVES_JORIS/mycustomview/src/branch/GLPI_12) | 1.2.0 | aucune release |
-| 11.0 à 11.2 | [`GLPI_11`](https://jcd-forgejo.francecentral.cloudapp.azure.com/GLPI_PLUGIN_ARCHIVES_JORIS/mycustomview/src/branch/GLPI_11) | 1.1.2 | [MCV-GLPI_11-1.1.2](https://jcd-forgejo.francecentral.cloudapp.azure.com/GLPI_PLUGIN_ARCHIVES_JORIS/mycustomview/releases/tag/MCV-GLPI_11-1.1.2) |
-| 10.x | [`GLPI_10`](https://jcd-forgejo.francecentral.cloudapp.azure.com/GLPI_PLUGIN_ARCHIVES_JORIS/mycustomview/src/branch/GLPI_10) | 1.0.5 | [MCV-1.0.5](https://jcd-forgejo.francecentral.cloudapp.azure.com/GLPI_PLUGIN_ARCHIVES_JORIS/mycustomview/releases/tag/MCV-1.0.5) |
+| 12.0.x | `GLPI_12` | 1.2.0 | aucune release |
+| 11.0 à 11.2 | `GLPI_11` | 1.1.2 | `MCV-GLPI_11-1.1.2` |
+| 10.x | `GLPI_10` | 1.0.5 | `MCV-1.0.5` |
 
 Prenez la version qui correspond à votre GLPI : une version prévue pour une série de GLPI ne s'installe pas sur une autre.
 
