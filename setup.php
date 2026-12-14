@@ -77,7 +77,7 @@ function plugin_version_mycustomview()
       'version'        => PLUGIN_MYCUSTOMVIEW_VERSION,
       'author'         => 'REINERT Joris',
       'license'        => 'GPLv3+',
-      'homepage'       => 'https://jcd-forgejo.francecentral.cloudapp.azure.com/GLPI_PLUGIN_ARCHIVES_JORIS/mycustomview/releases',
+      'homepage'       => 'https://github.com/JCD-GLPI-PLUGINS-Archives/mycustomview/releases',
       'requirements'   => [
          'glpi' => [
                'min' => PLUGIN_MYCUSTOMVIEW_MIN_GLPI,
